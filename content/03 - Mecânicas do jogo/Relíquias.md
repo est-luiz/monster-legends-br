@@ -199,9 +199,17 @@ Essas recomendações não são regras absolutas. A decisão também depende do 
 
 Antes de sacrificar uma relíquia, avalie se ela pode ser útil para algum dos seus monstros.
 
+## Catálogo de relíquias
+
+Consulte as relíquias disponíveis no jogo, organizadas
+por tipo e raridade, com suas respectivas vantagens
+e disponibilidade de fabricação.
+
+- [[03 - Mecânicas do jogo/Catálogo de Relíquias/Espadas/index|Espadas]]
+
 ## Referências
 
 - [Central de Ajuda oficial — Socialpoint](https://socialpoint.helpshift.com/hc/en/3-monster-legends/faq/1587-what-are-relics/)
 - Observações, coleta de dados e experimentos realizados dentro do jogo pela comunidade Monster Legends BR.
 
-*Última revisão: 03/12/2026.*
+*Última revisão: 28/12/2026.*
