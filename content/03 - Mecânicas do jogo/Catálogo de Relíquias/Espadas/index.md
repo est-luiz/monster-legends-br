@@ -12,13 +12,13 @@ Este catálogo reúne 31 espadas distintas, organizadas por raridade, apresentan
 
 | Raridade | Nível máximo | Quantidade |
 | --- | ---: | ---: |
-| [[Bronze\|Bronze]] | 25 | 5 |
-| [[Prata\|Prata]] | 30 | 3 |
-| [[Ouro\|Ouro]] | 35 | 2 |
-| [[Diamante\|Diamante]] | 40 | 6 |
-| [[Obsidiana\|Obsidiana]] | 45 | 5 |
-| [[Antigo\|Antigo]] | 50 | 7 |
-| [[Esmeralda\|Esmeralda]] | 50 | 3 |
+| [[03 - Mecânicas do jogo/Catálogo de Relíquias/Espadas/Bronze\|Bronze]] | 25 | 5 |
+| [[03 - Mecânicas do jogo/Catálogo de Relíquias/Espadas/Prata\|Prata]] | 30 | 3 |
+| [[03 - Mecânicas do jogo/Catálogo de Relíquias/Espadas/Ouro\|Ouro]] | 35 | 2 |
+| [[03 - Mecânicas do jogo/Catálogo de Relíquias/Espadas/Diamante\|Diamante]] | 40 | 6 |
+| [[03 - Mecânicas do jogo/Catálogo de Relíquias/Espadas/Obsidiana\|Obsidiana]] | 45 | 5 |
+| [[03 - Mecânicas do jogo/Catálogo de Relíquias/Espadas/Antigo\|Antigo]] | 50 | 7 |
+| [[03 - Mecânicas do jogo/Catálogo de Relíquias/Espadas/Esmeralda\|Esmeralda]] | 50 | 3 |
 | **Total** | — | **31** |
 
 ## Sobre o catálogo
