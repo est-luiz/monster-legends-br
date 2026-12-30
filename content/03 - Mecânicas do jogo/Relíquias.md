@@ -173,6 +173,50 @@ São necessários testes adicionais para confirmar se esses valores se aplicam a
 > [!warning] Escolha cuidadosamente quais relíquias aprimorar
 > Sacrificar posteriormente uma relíquia aprimorada para fabricação pode representar a perda de parte dos recursos investidos em seu aprimoramento.
 
+
+### Condições de ativação
+
+As vantagens das relíquias possuem condições de ativação que determinam quando seus efeitos podem ser aplicados durante a batalha.
+
+#### Eventos de ativação
+
+- **Após ser atingido:** o portador ou seus aliados precisam ser atingidos, conforme especificado na vantagem.
+- **Após atingir:** o portador precisa atingir o alvo.
+- **Início da batalha:** ocorre assim que a batalha começa, independentemente da velocidade dos monstros.
+- **Início da rodada:** ocorre no início do turno do portador.
+- **Final da rodada:** ocorre ao término do turno do portador.
+- **Aplicação de efeito:** ocorre quando determinado efeito é aplicado, seja por meio de um ataque, uma vantagem ou um Efeito Dispersado (ED).
+
+#### Condições complementares
+
+- **Porcentagem de status:** o portador ou os alvos precisam estar acima ou abaixo de determinada porcentagem do status especificado.
+- **Livro ou facção:** exige a participação em determinado livro ou facção.
+- **Elemento:** exige que determinado monstro possua um elemento específico.
+- **Composição da equipe:** exige que todos os aliados cumpram determinada restrição.
+
+Uma vantagem pode apresentar múltiplas condições de ativação, que devem ser satisfeitas conforme sua descrição.
+
+#### Particularidades das ativações
+
+**Atingir e aplicar efeitos**
+
+A simples aplicação de um efeito não caracteriza um acerto para as vantagens que dependem de atingir ou ser atingido. É necessário que ocorra uma alteração direta de status (Força, Vida, Velocidade ou Resistência).
+
+**Turnos extras**
+
+Turnos extras também podem ativar vantagens de início e final da rodada, desde que suas condições sejam satisfeitas e ainda existam ativações disponíveis.
+
+**Verificação de status**
+
+As condições relacionadas à porcentagem de um status são verificadas após sua alteração, provocada por um ataque ou pela ativação de uma vantagem.
+
+#### Exemplo de ativação
+
+Considere uma vantagem que recupera vida do portador após ser atingido, caso esteja abaixo de 50% de vida.
+
+Se o portador estiver com 60% de vida e receber um ataque que o deixe com 40%, a vantagem poderá ser ativada, pois a condição é verificada após a alteração do status, desde que ainda existam ativações disponíveis.
+
+
 ## Gerenciamento eficiente de recursos
 
 Ao sacrificar uma relíquia, é importante avaliar sua utilidade tanto para fabricação quanto para aprimoramento.
@@ -212,4 +256,4 @@ e disponibilidade de fabricação.
 - [Central de Ajuda oficial — Socialpoint](https://socialpoint.helpshift.com/hc/en/3-monster-legends/faq/1587-what-are-relics/)
 - Observações, coleta de dados e experimentos realizados dentro do jogo pela comunidade Monster Legends BR.
 
-*Última revisão: 28/12/2026.*
+*Última revisão: 30/12/2026.*
