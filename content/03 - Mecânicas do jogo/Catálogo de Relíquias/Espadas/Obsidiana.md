@@ -83,3 +83,11 @@ Após atingir com uma habilidade, se a Vida do
 portador estiver acima de 50%, causa 46110 pontos
 de dano de Luz e aplica Queimadura a todos os
 inimigos. 2 ativações.
+
+---
+
+[[03 - Mecânicas do jogo/Catálogo de Relíquias/Espadas/index|Voltar ao catálogo de espadas]]
+
+---
+
+**Fonte:** Relicário do jogo.

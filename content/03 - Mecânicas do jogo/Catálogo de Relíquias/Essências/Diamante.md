@@ -31,3 +31,11 @@
 
 **Vantagens:**
 - Quando o portador morre, reanima-o com 44.395 pontos de Vida. 1 ativação.
+
+---
+
+[[03 - Mecânicas do jogo/Catálogo de Relíquias/Essências/index|Voltar ao catálogo de essências]]
+
+---
+
+**Fonte:** Relicário do jogo.

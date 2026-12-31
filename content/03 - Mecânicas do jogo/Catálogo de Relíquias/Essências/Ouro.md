@@ -15,3 +15,11 @@
 
 **Vantagens:**
 - No fim da rodada, se a Vida do portador estiver abaixo de 50%, concede 23.510 pontos de cura. 2 ativações.
+
+---
+
+[[03 - Mecânicas do jogo/Catálogo de Relíquias/Essências/index|Voltar ao catálogo de essências]]
+
+---
+
+**Fonte:** Relicário do jogo.

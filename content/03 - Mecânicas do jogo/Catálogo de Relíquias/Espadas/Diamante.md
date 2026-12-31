@@ -82,3 +82,11 @@ de dano de Escuridão a todos os inimigos.
 Após atingir com uma habilidade, se algum inimigo
 estiver Congelado, remove 180 pontos de Resistência
 de todos os inimigos. 2 ativações.
+
+---
+
+[[03 - Mecânicas do jogo/Catálogo de Relíquias/Espadas/index|Voltar ao catálogo de espadas]]
+
+---
+
+**Fonte:** Relicário do jogo.

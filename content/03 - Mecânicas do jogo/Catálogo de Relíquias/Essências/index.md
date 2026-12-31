@@ -18,8 +18,6 @@ As Essências são relíquias que podem proporcionar cura, ressuscitação, recu
 | [[03 - Mecânicas do jogo/Catálogo de Relíquias/Essências/Esmeralda\|Esmeralda]] | 2 | 0 |
 | **Total** | **28** | **23** |
 
-As vantagens apresentadas no catálogo correspondem ao nível máximo de cada relíquia.
-
-[[03 - Mecânicas do jogo/Relíquias|Voltar ao Guia de Relíquias]]
+Para mais informações sobre obtenção, aprimoramento e fabricação, consulte o [[Relíquias|Guia de Relíquias]].
 
 *Última revisão: 30/12/2026.*

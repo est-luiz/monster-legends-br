@@ -28,7 +28,7 @@ Este catálogo reúne 31 espadas distintas, organizadas por raridade, apresentan
 - As descrições foram revisadas para facilitar a leitura, preservando o funcionamento das vantagens.
 - Os termos Força e Poder foram mantidos conforme as descrições do jogo.
 
-Para compreender as mecânicas de fabricação, aprimoramento e gerenciamento de recursos, consulte o [[Relíquias|Guia de Relíquias]].
+Para mais informações sobre obtenção, aprimoramento e fabricação, consulte o [[Relíquias|Guia de Relíquias]].
 
 ---
 

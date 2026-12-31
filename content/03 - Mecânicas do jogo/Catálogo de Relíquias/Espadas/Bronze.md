@@ -46,3 +46,11 @@ Dano Físico a um inimigo aleatório. 1 ativação.
 **Vantagem:**
 Quando o portador é reanimado, causa 1370 pontos
 de dano de Magia a todos os inimigos. 1 ativação.
+
+---
+
+[[03 - Mecânicas do jogo/Catálogo de Relíquias/Espadas/index|Voltar ao catálogo de espadas]]
+
+---
+
+**Fonte:** Relicário do jogo.

@@ -21,3 +21,11 @@ de Armadura e Proteção física. 2 ativações.
 Após ser atingido por uma habilidade, se o alvo estiver
 Possuído ou Atordoado, remove 108 pontos de Resistência
 do atacante. 2 ativações.
+
+---
+
+[[03 - Mecânicas do jogo/Catálogo de Relíquias/Espadas/index|Voltar ao catálogo de espadas]]
+
+---
+
+**Fonte:** Relicário do jogo.

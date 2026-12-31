@@ -174,3 +174,11 @@ do Dojo da Fúria e a Resistência de qualquer
 aliado estiver abaixo de 50%, concede 488
 pontos de Resistência aos alvos e aplica
 Marcas do mal a todos os aliados. 2 ativações.
+
+---
+
+[[03 - Mecânicas do jogo/Catálogo de Relíquias/Espadas/index|Voltar ao catálogo de espadas]]
+
+---
+
+**Fonte:** Relicário do jogo.

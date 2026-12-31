@@ -18,3 +18,11 @@
 - Quando o portador morre, reanima-o com 723.212 pontos de Vida. 1 ativação.
 - Após ser atingido por uma habilidade, se a Resistência do atacante estiver acima de 50%, remove 990 pontos de Resistência do atacante e aplica Afogado a ele. 2 ativações.
 - No início da rodada, se qualquer aliado for da facção Nova Onda e a Vida dele estiver abaixo de 50%, cura todos os aliados em 403.070 pontos e ganha uma proteção aleatória. 1 ativação.
+
+---
+
+[[03 - Mecânicas do jogo/Catálogo de Relíquias/Essências/index|Voltar ao catálogo de essências]]
+
+---
+
+**Fonte:** Relicário do jogo.

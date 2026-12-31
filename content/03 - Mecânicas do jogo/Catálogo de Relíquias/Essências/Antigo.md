@@ -68,3 +68,11 @@
 - Quando o portador morre, reanima-o com 289.285 pontos de Vida. 1 ativação.
 - No início da rodada, se a Vida do portador estiver abaixo de 50%, concede aumento de 27.900 pontos de Poder (1 rodada) e aplica 50% de Proteção antidano ao portador. 2 ativações.
 - No início da rodada, se todos os aliados forem da Facção Civilização do Cosmo e a Vida do portador estiver abaixo de 50%, aplica Dobro de dano ao portador. 1 ativação.
+
+---
+
+[[03 - Mecânicas do jogo/Catálogo de Relíquias/Essências/index|Voltar ao catálogo de essências]]
+
+---
+
+**Fonte:** Relicário do jogo.

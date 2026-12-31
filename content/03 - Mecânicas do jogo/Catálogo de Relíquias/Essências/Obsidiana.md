@@ -42,3 +42,11 @@
 
 **Vantagens:**
 - Quando o portador morre, é ressuscitado com 63.552 pontos de Vida, e todos os aliados ganham 149 pontos de Resistência. 1 ativação.
+
+---
+
+[[03 - Mecânicas do jogo/Catálogo de Relíquias/Essências/index|Voltar ao catálogo de essências]]
+
+---
+
+**Fonte:** Relicário do jogo.

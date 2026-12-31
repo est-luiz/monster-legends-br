@@ -30,3 +30,11 @@ Congelado, causa 2220 pontos de dano de Água ao alvo.
 Após atingir com uma habilidade, se o alvo estiver
 Atordoado, causa 2220 pontos de dano de Terra ao alvo.
 2 ativações.
+
+---
+
+[[03 - Mecânicas do jogo/Catálogo de Relíquias/Espadas/index|Voltar ao catálogo de espadas]]
+
+---
+
+**Fonte:** Relicário do jogo.

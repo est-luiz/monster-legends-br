@@ -32,5 +32,9 @@ title: Máscaras de Esmeralda
 
 ---
 
+[[03 - Mecânicas do jogo/Catálogo de Relíquias/Máscaras/index|Voltar ao catálogo de máscaras]]
+
+---
+
 **Fonte:** Relicário do jogo  
 **Última verificação:** 29/12/2026

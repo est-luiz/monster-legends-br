@@ -38,3 +38,11 @@
 
 **Vantagens:**
 - No início da batalha, concede aumento de 15.260 pontos à Vida Máxima do portador. 2 ativações.
+
+---
+
+[[03 - Mecânicas do jogo/Catálogo de Relíquias/Essências/index|Voltar ao catálogo de essências]]
+
+---
+
+**Fonte:** Relicário do jogo.

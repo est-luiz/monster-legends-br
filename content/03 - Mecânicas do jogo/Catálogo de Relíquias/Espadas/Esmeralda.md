@@ -81,3 +81,11 @@ do Paraíso Celestial e a Resistência do portador
 estiver abaixo de 50%, concede 678 pontos de
 Resistência e aplica Incentivo de dano menor
 ao portador. 2 ativações.
+
+---
+
+[[03 - Mecânicas do jogo/Catálogo de Relíquias/Espadas/index|Voltar ao catálogo de espadas]]
+
+---
+
+**Fonte:** Relicário do jogo.

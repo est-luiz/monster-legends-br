@@ -252,11 +252,11 @@ e disponibilidade de fabricação.
 - [[03 - Mecânicas do jogo/Catálogo de Relíquias/Espadas/index|Espadas]]
 - [[03 - Mecânicas do jogo/Catálogo de Relíquias/Máscaras/index|Máscaras]]
 - [[03 - Mecânicas do jogo/Catálogo de Relíquias/Essências/index|Essências]]
-
+* [[03 - Mecânicas do jogo/Catálogo de Relíquias/Amuletos/index|Amuletos]] 
 
 ## Referências
 
 - [Central de Ajuda oficial — Socialpoint](https://socialpoint.helpshift.com/hc/en/3-monster-legends/faq/1587-what-are-relics/)
 - Observações, coleta de dados e experimentos realizados dentro do jogo pela comunidade Monster Legends BR.
 
-*Última revisão: 30/12/2026.*
+*Última revisão: 31/12/2026.*

@@ -22,3 +22,11 @@
 
 **Vantagens:**
 - No início da batalha, concede aumento de 30.550 pontos à Vida Máxima de um aliado aleatório por 1 rodada. 1 ativação.
+
+---
+
+[[03 - Mecânicas do jogo/Catálogo de Relíquias/Essências/index|Voltar ao catálogo de essências]]
+
+---
+
+**Fonte:** Relicário do jogo.
