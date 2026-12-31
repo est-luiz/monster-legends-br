@@ -20,4 +20,6 @@ As Essências são relíquias que podem proporcionar cura, ressuscitação, recu
 
 As vantagens apresentadas no catálogo correspondem ao nível máximo de cada relíquia.
 
+[[03 - Mecânicas do jogo/Relíquias|Voltar ao Guia de Relíquias]]
+
 *Última revisão: 30/12/2026.*
