@@ -18,3 +18,5 @@ Os amuletos são relíquias que apresentam vantagens ofensivas, defensivas e de 
 ---
 
 Para mais informações sobre obtenção, aprimoramento e fabricação, consulte o [[Relíquias|Guia de Relíquias]].
+
+**Última verificação:** 31/12/2026.

@@ -244,15 +244,12 @@ Antes de sacrificar uma relíquia, avalie se ela pode ser útil para algum dos s
 
 ## Catálogo de relíquias
 
-Consulte as relíquias disponíveis no jogo, organizadas
-por tipo e raridade, com suas respectivas vantagens
-e disponibilidade de fabricação.
-
+Consulte as relíquias disponíveis no jogo, organizadas por tipo e raridade, com suas respectivas vantagens e disponibilidade de fabricação.
 
 - [[03 - Mecânicas do jogo/Catálogo de Relíquias/Espadas/index|Espadas]]
 - [[03 - Mecânicas do jogo/Catálogo de Relíquias/Máscaras/index|Máscaras]]
 - [[03 - Mecânicas do jogo/Catálogo de Relíquias/Essências/index|Essências]]
-* [[03 - Mecânicas do jogo/Catálogo de Relíquias/Amuletos/index|Amuletos]] 
+- [[03 - Mecânicas do jogo/Catálogo de Relíquias/Amuletos/index|Amuletos]]
 
 ## Referências
 
