@@ -248,7 +248,11 @@ Consulte as relíquias disponíveis no jogo, organizadas
 por tipo e raridade, com suas respectivas vantagens
 e disponibilidade de fabricação.
 
+
 - [[03 - Mecânicas do jogo/Catálogo de Relíquias/Espadas/index|Espadas]]
+- [[03 - Mecânicas do jogo/Catálogo de Relíquias/Máscaras/index|Máscaras]]
+- [[03 - Mecânicas do jogo/Catálogo de Relíquias/Essências/index|Essências]]
+
 
 ## Referências
 
